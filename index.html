@@ -6,6 +6,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Benchmark Bizcon LLP | Business & Wealth Solutions</title>
+<meta name="description" content="Explore Benchmark Bizcon LLP's equity-focused investment awareness, business services, founders and investment philosophy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
 :root {
@@ -630,53 +634,110 @@ footer {
     }
 }
 </style>
+<link rel="stylesheet" href="site.css">
+<script src="site-motion.js" defer></script>
+<script src="site-header.js" defer></script>
 </head>
 
 <body>
 
-<header>
-    <div class="logo">
-        BENCHMARK
-        <small>BIZCON LLP</small>
-    </div>
+<a class="skip-link" href="#home">Skip to content</a>
+<header class="site-header">
+    <button class="header-icon menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path class="menu-line menu-line-top" d="M4 6h16"></path>
+            <path class="menu-line menu-line-middle" d="M4 12h16"></path>
+            <path class="menu-line menu-line-bottom" d="M4 18h16"></path>
+        </svg>
+    </button>
 
-    <nav>
-        
+    <a class="logo" href="#home" aria-label="Benchmark Bizcon LLP home">
+        <span>BENCHMARK</span>
+        <small>BIZCON LLP</small>
+    </a>
+
+    <button class="header-icon search-toggle" type="button" aria-expanded="false" aria-controls="header-search" aria-label="Open site search">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10.8" cy="10.8" r="6.3"></circle>
+            <path d="m15.5 15.5 4.2 4.2"></path>
+        </svg>
+    </button>
+
+    <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation" hidden>
         <a href="#home" data-en="Home" data-mr="मुख्यपृष्ठ">Home</a>
         <a href="#about" data-en="About Us" data-mr="आमच्याबद्दल">About Us</a>
-        <a href="#wealth" data-en="Wealth Management" data-mr="संपत्ती व्यवस्थापन">Wealth Management</a>
-        <a href="#gallery" data-en="Gallery" data-mr="गॅलरी">Gallery</a>
+        <a href="#wealth" data-en="Investing" data-mr="गुंतवणूक">Investing</a>
+        <a href="#services" data-en="Services" data-mr="सेवा">Services</a>
+        <a href="#approach" data-en="Our approach" data-mr="आमचा दृष्टिकोन">Our approach</a>
         <details class="dropdown">
-            <summary class="dropdown-toggle" data-en="Services ▾" data-mr="आमच्या सेवा ▾">Services ▾</summary>
+            <summary class="dropdown-toggle" data-en="More ▾" data-mr="अधिक ▾">More ▾</summary>
             <div class="dropdown-menu">
-                <a href="Home.html#services" data-en="All Services" data-mr="सर्व सेवा">All Services</a>
-                <a href="Products.html" data-en="Products" data-mr="उत्पादने">Products</a>
+                <a href="Products.html" data-en="Products & partners" data-mr="उत्पादने आणि भागीदार">Products &amp; partners</a>
+                <a href="#feedback" data-en="Feedback" data-mr="अभिप्राय">Feedback</a>
             </div>
         </details>
-        <a href="#query">Submit Query</a>
-        <a href="#feedback">Feedback</a>
+        <a class="nav-cta" href="#query" data-en="Enquire" data-mr="चौकशी">Enquire</a>
         <a href="#contact" data-en="Contact" data-mr="संपर्क">Contact</a>
         <button class="lang-btn" onclick="toggleLanguage()">मराठी</button>
     </nav>
+
+    <form class="header-search" id="header-search" role="search" hidden>
+        <label class="sr-only" for="site-search">Search this page</label>
+        <div class="search-row">
+            <input id="site-search" name="q" type="search" placeholder="Search sections and services" required>
+            <button type="submit">Search</button>
+        </div>
+        <p class="search-status" aria-live="polite"></p>
+    </form>
 </header>
 
 <!-- HOME -->
 <section class="hero" id="home">
+  <div class="hero-grid">
     <div class="hero-content">
+        <span class="eyebrow">MARKET EXPERIENCE. THOUGHTFUL GUIDANCE.</span>
         <h1>
-            Building Better Opportunities
-            <span>For Your Future.</span>
+            Move through markets
+            <span>with clarity.</span>
         </h1>
 
         <p>
-            Benchmark Bizcon LLP brings together wealth management,
-            business consultancy and professional services to help
-            you move forward with confidence.
+            Equity-led insight, disciplined investing principles and practical
+            business services — built around a more considered way to move forward.
         </p>
 
-        <a href="#services" class="btn">Explore Our Services</a>
+        <div class="hero-actions">
+          <a href="#services" class="btn">Explore our services</a>
+          <a href="#about" class="text-link">Meet the founders&nbsp; →</a>
+        </div>
+        <div class="hero-note">Equities · Wealth awareness · Business solutions</div>
     </div>
+    <aside class="hero-philosophy-panel" aria-label="EquiBulls investment philosophy">
+      <span class="panel-kicker">AN EQUITY-FIRST OUTLOOK</span>
+      <div class="panel-chart" aria-hidden="true">
+        <svg viewBox="0 0 520 230" role="presentation">
+          <path class="chart-grid" d="M0 45H520M0 105H520M0 165H520"></path>
+          <path class="chart-line" d="M0 182C48 174 60 130 102 142S157 161 196 111 252 126 294 83 348 101 388 62 450 79 520 18"></path>
+          <circle class="chart-dot" cx="520" cy="18" r="6"></circle>
+        </svg>
+      </div>
+      <div class="panel-copy">
+        <span>STAY CURIOUS. STAY DISCIPLINED.</span>
+        <h2>Think in cycles.<br>Respect the process.</h2>
+        <p>Market awareness and thoughtful decisions over the noise of every market move.</p>
+      </div>
+      <div class="panel-footer">
+        <span>THE EQUIBULLS MINDSET</span>
+        <strong>BUY BEST. TAKE REST.</strong>
+      </div>
+    </aside>
+  </div>
 </section>
+
+<aside class="market-quote" aria-label="Investment philosophy">
+  <span>A THOUGHT FOR EVERY MARKET</span>
+  <blockquote>“The market rewards discipline more consistently than prediction.”</blockquote>
+</aside>
 
 <!-- ABOUT US -->
 <!-- =====================================
@@ -690,18 +751,19 @@ footer {
       <p>Building financial awareness, creating value and empowering investors through experience, knowledge and disciplined strategies.</p>
     </div>
 
-    <div class="founders-heading">
+    <div class="founders-heading" id="founders">
       <span class="eyebrow">OUR LEADERSHIP</span>
       <h2>Meet Our Founders</h2>
-   
+      <p>Two perspectives, one steady belief in informed and disciplined investing.</p>
+    </div>
 
     <div class="founders-grid">
       <article class="founder-card">
         <div class="founder-image">
-          <img src="src/shriniwas.jpg" alt="Portrait of Shriniwas M. Jakhotia, EquiBulls founder, facing the camera in a white shirt against a plain light background." loading="lazy">
+          <img src="src/Image/Shrini.png" alt="Shriniwas M. Jakhotia, co-founder" loading="lazy">
         </div>
         <div class="founder-info">
-         
+          <span class="founder-designation">CO-FOUNDER · FINANCE</span>
           <h3>Shriniwas M. Jakhotia</h3>
           <h4>Master's Degree in Finance</h4>
           <span class="experience"><span>20+</span> Years of Experience</span>
@@ -712,10 +774,10 @@ footer {
 
       <article class="founder-card">
         <div class="founder-image">
-          <img src="src/ritesh.jpg" alt="Ritesh R. Muthiyan looks directly at the camera in a professional portrait, wearing rimless glasses, a dark shirt and a moustache against a plain light-gray background." loading="lazy">
+          <img src="src/Image/Ritesh.png" alt="Ritesh R. Muthiyan, co-founder" loading="lazy">
         </div>
-        <div class="founder-info"> 
-        
+        <div class="founder-info">
+          <span class="founder-designation">CO-FOUNDER · CLIENT RELATIONSHIPS</span>
           <h3>Ritesh R. Muthiyan</h3>
           <h4>Master's Degree in Marketing</h4>
           <span class="experience"><span>20+</span> Years of Experience</span>
@@ -745,7 +807,7 @@ footer {
       </div>
     </div>
 
-    <div class="equibulls-value principles-block">
+    <div class="equibulls-value principles-block" id="approach">
       <div class="value-icon">03</div>
       <div class="value-content">
         <span class="eyebrow">WHAT WE BELIEVE</span>

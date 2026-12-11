@@ -244,22 +244,50 @@ footer {
 </style>
 <link rel="stylesheet" href="site.css">
 <script src="site-motion.js" defer></script>
+<script src="site-header.js" defer></script>
 </head>
 
 <body>
 
-<header>
-<nav aria-label="Main navigation">
-  <div class="logo">Benchmark Bizcon LLP</div>
-  <div>
+<a class="skip-link" href="#jmfinancial">Skip to content</a>
+<header class="site-header">
+  <button class="header-icon menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path class="menu-line menu-line-top" d="M4 6h16"></path>
+      <path class="menu-line menu-line-middle" d="M4 12h16"></path>
+      <path class="menu-line menu-line-bottom" d="M4 18h16"></path>
+    </svg>
+  </button>
+
+  <a class="logo" href="index.html" aria-label="Benchmark Bizcon LLP home">
+    <span>BENCHMARK</span>
+    <small>BIZCON LLP</small>
+  </a>
+
+  <button class="header-icon search-toggle" type="button" aria-expanded="false" aria-controls="header-search" aria-label="Open site search">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="10.8" cy="10.8" r="6.3"></circle>
+      <path d="m15.5 15.5 4.2 4.2"></path>
+    </svg>
+  </button>
+
+  <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation" hidden>
     <a href="index.html">Home</a>
     <a href="index.html#about">About Us</a>
     <a href="#jmfinancial">JM Financial</a>
     <a href="#benchmark">Our Services</a>
     <a href="#equibulls">EquiBulls</a>
     <a href="index.html#query">Enquiry</a>
-  </div>
-</nav>
+  </nav>
+
+  <form class="header-search" id="header-search" role="search" hidden>
+    <label class="sr-only" for="site-search">Search this page</label>
+    <div class="search-row">
+      <input id="site-search" name="q" type="search" placeholder="Search sections and services" required>
+      <button type="submit">Search</button>
+    </div>
+    <p class="search-status" aria-live="polite"></p>
+  </form>
 </header>
 
 <section class="hero hero-products">

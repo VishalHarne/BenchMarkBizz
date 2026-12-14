@@ -81,12 +81,17 @@
     }
 
     document.querySelectorAll(".search-target").forEach(section => section.classList.remove("search-target"));
-    match.classList.add("search-target");
-    match.scrollIntoView({
+    const matchingCard = [...match.querySelectorAll(".gallery-card")]
+      .find(card => !card.hidden && card.textContent.toLocaleLowerCase().includes(query));
+    const target = matchingCard || match;
+    target.classList.add("search-target");
+    target.scrollIntoView({
       behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
       block: "start"
     });
-    const heading = match.querySelector("h1, h2, h3");
+    const heading = matchingCard
+      ? matchingCard.querySelector(".person-name")
+      : match.querySelector("h1, h2, h3");
     status.textContent = `Jumped to ${heading ? heading.textContent.trim() : "the matching section"}.`;
   });
 })();

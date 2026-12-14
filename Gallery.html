@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Gallery | Benchmark Bizcon LLP</title>
+  <meta name="description" content="Browse Benchmark Bizcon LLP's moments with public leaders, dignitaries and distinguished guests.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
+  <script src="site-motion.js" defer></script>
+  <script src="site-header.js" defer></script>
+  <script src="gallery.js" defer></script>
+</head>
+<body class="gallery-page">
+  <a class="skip-link" href="#photo-gallery">Skip to photos</a>
+  <header class="site-header">
+    <button class="header-icon menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path class="menu-line menu-line-top" d="M4 6h16"></path>
+        <path class="menu-line menu-line-middle" d="M4 12h16"></path>
+        <path class="menu-line menu-line-bottom" d="M4 18h16"></path>
+      </svg>
+    </button>
+
+    <a class="logo" href="index.html" aria-label="Benchmark Bizcon LLP home">
+      <span>BENCHMARK</span>
+      <small>BIZCON LLP</small>
+    </a>
+
+    <button class="header-icon search-toggle" type="button" aria-expanded="false" aria-controls="header-search" aria-label="Open site search">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="10.8" cy="10.8" r="6.3"></circle>
+        <path d="m15.5 15.5 4.2 4.2"></path>
+      </svg>
+    </button>
+
+    <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation" hidden>
+      <a href="index.html">Home</a>
+      <a href="index.html#about">About Us</a>
+      <a href="index.html#wealth">Investing</a>
+      <a href="index.html#services">Services</a>
+      <a href="Gallery.html" aria-current="page">Photo Gallery</a>
+      <a href="Products.html">Products &amp; partners</a>
+      <a href="index.html#query">Enquire</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+
+    <form class="header-search" id="header-search" role="search" hidden>
+      <label class="sr-only" for="site-search">Search this page</label>
+      <div class="search-row">
+        <input id="site-search" name="q" type="search" placeholder="Search photos and names" required>
+        <button type="submit">Search</button>
+      </div>
+      <p class="search-status" aria-live="polite"></p>
+    </form>
+  </header>
+
+  <section class="gallery-hero" aria-labelledby="gallery-title">
+    <div class="gallery-hero-inner">
+      <span class="gallery-eyebrow">PEOPLE · PARTNERSHIPS · PURPOSE</span>
+      <h1 id="gallery-title">Dignitaries &amp; <span>public figures</span></h1>
+      <p>A collection of memorable moments with public leaders, distinguished guests and friends of Benchmark Bizcon.</p>
+      <div class="gallery-hero-note"><span aria-hidden="true"></span>Shared moments, lasting connections</div>
+    </div>
+    <div class="gallery-hero-mark" aria-hidden="true">B</div>
+  </section>
+
+  <section class="gallery-controls" aria-label="Find photos">
+    <div class="gallery-tools">
+      <label class="gallery-search">
+        <span class="sr-only">Search by name or role</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="10.8" cy="10.8" r="6.3"></circle>
+          <path d="m15.5 15.5 4.2 4.2"></path>
+        </svg>
+        <input id="gallery-search" type="search" placeholder="Search a name or role">
+      </label>
+      <label class="sr-only" for="person-filter">Filter by person</label>
+      <select id="person-filter">
+        <option value="">All people</option>
+      </select>
+      <button class="gallery-reset" id="clear-filters" type="button">Clear filters</button>
+    </div>
+    <nav id="index-bar" class="gallery-index" aria-label="Browse photos by name"></nav>
+    <p class="gallery-result-count" id="gallery-result-count" role="status" aria-live="polite">Showing all 38 moments</p>
+  </section>
+
+  <main class="gallery-page-main">
+    <section class="gallery-container" id="photo-gallery" aria-label="Dignitary and public figure photos">
+
+      <!-- Post 1 -->
+    <div class="gallery-card">
+      <div class="image-frame">
+        <span class="post-number">#1</span>
+        <img src="Photo/WhatsApp Image 2026-12-05 at 12.52.27 PM.jpeg" alt="Hon. Devendra Fadnavis">
+      </div>
+      <div class="card-info">
+        <h2 class="person-name">Hon. Devendra Fadnavis</h2>
+        <p class="person-position">Chief Minister of Maharashtra</p>
+      </div>
+    </div>
+
+  <!-- Post 2 -->
+    <div class="gallery-card">
+      <div class="image-frame">
+        <span class="post-number">#2</span>
+        <img src="Photo/WhatsApp Image 2026-12-05 at 12.52.31 PM (1).jpeg" alt="Hon. Eknath Shinde">
+      </div>
+      <div class="card-info">
+        <h2 class="person-name">Hon. Eknath Shinde</h2>
+        <p class="person-position">Deputy Chief Minister of Maharashtra</p>
+      </div>
+    </div>
+
+      <!-- Post 3 -->
+    <div class="gallery-card">
+      <div class="image-frame">
+        <span class="post-number">#3</span>
+        <img src="Photo/WhatsApp Image 2026-12-05 at 12.52.31 PM (2).jpeg" alt="Hon. Eknath Shinde">
+      </div>
+      <div class="card-info">
+        <h2 class="person-name">Hon. Eknath Shinde</h2>
+        <p class="person-position">Deputy Chief Minister of Maharashtra</p>
+      </div>
+    </div>
+
+
+    <!-- Post 4 -->
+    <div class="gallery-card">
+      <div class="image-frame">
+        <span class="post-number">#4</span>
+        <img src="Photo/WhatsApp Image 2026-12-05 at 12.52.16 PM.jpeg" alt="Hon. Nitesh Rane">
+      </div>
+      <div class="card-info">
+        <h2 class="person-name">Hon. Nitesh Rane</h2>
+        <p class="person-position">Minister Of Ports Development Of Maharashtra</p>
+      </div>
+    </div>
+
+    <!-- Post 5 -->
+    <div class="gallery-card">
+      <div class="image-frame">
+        <span class="post-number">#5</span>
+        <img src="Photo/WhatsApp Image 2026-12-05 at 12.52.17 PM (1).jpeg" alt="Hon. Bala Nandgaonkar">
+      </div>
+      <div class="card-info">
+        <h2 class="person-name">Hon. Bala Nandgaonkar</h2>
+        <p class="person-position">Senior MNS Leader & Former Minister</p>
+      </div>
+    </div>
+
+    <!-- Post 6 -->
+    <div class="gallery-card">
+      <div class="image-frame">
+        <span class="post-number">#6</span>
+        <img src="Photo/WhatsApp Image 2026-12-05 at 12.52.17 PM (2).jpeg" alt="Hon. Raj Thackeray & Hon. Bala Nandgaonkar">
+      </div>
+      <div class="card-info">
+        <h2 class="person-name">Hon. Raj Thackeray & Hon. Bala Nandgaonkar</h2>
+        <p class="person-position">President, Maharashtra Navnirman Sena (MNS)</p>
+      </div>
+    </div>
+
+    <!-- Post 7 -->
+    <div class="gallery-card">
+      <div class="image-frame">
+        <span class="post-number">#7</span>
+        <img src="Photo/WhatsApp Image 2026-12-05 at 12.52.18 PM.jpeg" alt="Three men stand together facing the camera inside an ice cream shop. The man in the center wears a white shirt, and the men on either side wear blue shirts. Wooden display panels and ice cream counters fill the background, where a sign reads ORIGINAL ICE CREAM FOR THE ORIGINAL CITY. The group appears relaxed.">
+      </div>
+      <div class="card-info">
+        <h2 class="person-name">Hon. Om Raje Nimbalkar</h2>
+        <p class="person-position">Member of the Lok sabha</p>
+      </div>
+    </div>
+
+    <!-- Post 8 -->
+    <div class="gallery-card">
+      <div class="image-frame">
+        <span class="post-number">#8</span>
+        <img src="Photo/WhatsApp Image 2026-12-05 at 12.52.19 PM.jpeg" alt="Hon. Amol Balwadkar">
+      </div>
+      <div class="card-info">
+        <h2 class="person-name">Hon. Amol Balwadkar</h2>
+        <p class="person-position">Corporator &amp; Political Leader, Pune</p>
+      </div>
+    </div>
+
+    <!-- Post 9 -->
+    <div class="gallery-card">
+      <div class="image-frame">
+        <span class="post-number">#9</span>
+        <img src="Photo/WhatsApp Image 2026-12-05 at 12.52.20 PM (1).jpeg" alt="Hon. Sujay Vikhe-Patil">
+      </div>
+      <div class="card-info">
+        <h2 class="person-name">Hon. DR Sujay Vikhe-Patil</h2>
+        <p class="person-position">Former Member Of The Lok Sabha</p>
+      </div>
+    </div>
+
+    <!-- Post 10 -->
+    <div class="gallery-card">
+      <div class="image-frame">
+        <span class="post-number">#10</span>
+        <img src="Photo/WhatsApp Image 2026-12-05 at 12.52.20 PM.jpeg" alt="Om Raje Nimbalkar">
+      </div>
+      <div class="card-info">
+        <h2 class="person-name">Hon.Om Raje Nimbalkar</h2>
+        <p class="person-position">Member of the Lok sabha</p>
+      </div>
+    </div>
+
+    <!-- Post 11 -->
+    <div class="gallery-card">
+      <div class="image-frame">
+        <span class="post-number">#11</span>
+        <img src="Photo/WhatsApp Image 2026-12-05 at 12.52.17 PM.jpeg" alt="Raju Bhaiya Navghare">
+      </div>
+      <div class="card-info">
+         <h2 class="person-name">Hon. Raju Bhaiya Navghare</h2>
+        <p class="person-position">MLA,(Basmath Assembly Constituency),Maharashtra</p>
+      </div>
+    </div>
+
+    <!-- Post 12 -->
+    <div class="gallery-card">
+      <div class="image-frame">
+        <span class="post-number">#12</span>
+        <img src="Photo/WhatsApp Image 2026-12-05 at 12.52.22 PM.jpeg" alt="Hon. Bala Nandgaonkar">
+      </div>
+      <div class="card-info">
+        <h2 class="person-name">Hon. Bala Nandgaonkar</h2>
+        <p class="person-position">Senior MNS Leader & Former Minister</p>
+      </div>
+    </div>
+
+    <!-- Post 13 -->
+    <div class="gallery-card">
+      <div class="image-frame">
+        <span class="post-number">#13</span>
+        <img src="Photo/WhatsApp Image 2026-12-05 at 12.52.23 PM.jpeg" alt="Hon. Kiren Rijiju">
+      </div>
+      <div class="card-info">
+        <h2 class="person-name">Hon. Kiren Rijiju</h2>
+        <p class="person-position">Union Minister, Government of India</p>
+      </div>
+    </div>
+
+  
+    <!-- Post 14 -->
+    <div class="gallery-card">
+      <div class="image-frame">
+        <span class="post-number">#14</span>
+        <img src="Photo/WhatsApp Image 2026-12-05 at 12.52.28 PM (1).jpeg" alt="Hon. Murlidhar Mohol">
+      </div>
+      <div class="card-info">
+        <h2 class="person-name">Hon. Murlidhar Mohol</h2>
+        <p class="person-position">Union Minister of State & MP, Pune</p>
+      </div>
+    </div>
+
+    <!-- Post 15 -->
+    <div class="gallery-card">
+      <div class="image-frame">
+        <span class="post-number">#15</span>
+        <img src="Photo/WhatsApp Image 2026-12-05 at 12.52.28 PM (2).jpeg" alt="Hon. Sunil Tatkare">
+      </div>
+      <div class="card-info">
+        <h2 class="person-name">Hon. Sunil Tatkare</h2>
+        <p class="person-position">Member of Parliament & State President, NCP</p>
+      </div>
+    </div>
+
+    <!-- Post 16 -->
+    <div class="gallery-card">
+      <div class="image-frame">
+        <span class="post-number">#16</span>
+        <img src="Photo/WhatsApp Image 2026-12-05 at 12.52.28 PM.jpeg" alt="Hon. Raj Thackeray">
+      </div>
+      <div class="card-info">
+        <h2 class="person-name">Hon. Raj Thackeray</h2>
+        <p class="person-position">President, Maharashtra Navnirman Sena (MNS)</p>
+      </div>
+    </div>
+
+    <!-- Post 17 -->
+    <div class="gallery-card">
+      <div class="image-frame">
+        <span class="post-number">#17</span>
+        <img src="Photo/WhatsApp Image 2026-12-05 at 12.52.29 PM (1).jpeg" alt="Hon. Raju Bhaiya Navghare">
+      </div>
+      <div class="card-info">
+         <h2 class="person-name">Hon. Raju Bhaiya Navghare</h2>
+         <p class="person-position">MLA,(Basmath Assembly Constituency),Maharashtra</p>
+      </div>
+    </div>
+
+    <!-- Post 18 -->
+    <div class="gallery-card">
+      <div class="image-frame">
+        <span class="post-number">#18</span>
+        <img src="Photo/WhatsApp Image 2026-12-05 at 12.52.29 PM (2).jpeg" alt="Hon. Raju Bhaiya Navghare">
+      </div>
+      <div class="card-info">
+        <h2 class="person-name">Hon. Raju Bhaiya Navghare</h2>
+         <p class="person-position">MLA,(Basmath Assembly Constituency),Maharashtra</p>
+      </div>
+    </div>
+
+    <!-- Post 19 -->
+    <div class="gallery-card">
+      <div class="image-frame">
+        <span class="post-number">#19</span>
+        <img src="Photo/WhatsApp Image 2026-12-05 at 12.52.29 PM.jpeg" alt="Suresh Dhas">
+      </div>
+      <div class="card-info">
+        <h2 class="person-name">Hon. Suresh Dhas </h2>
+        <p class="person-position"> MLA</p>
+      </div>
+    </div>
+
+    <!-- Post 20 -->
+    <div class="gallery-card">
+      <div class="image-frame">
+        <span class="post-number">#20</span>
+        <img src="Photo/WhatsApp Image 2026-12-05 at 12.52.30 PM (1).jpeg" alt=" Hardeek Joshi">
+      </div>
+      <div class="card-info">
+        <h2 class="person-name">Hon.Hardeek Joshi</h2>
+        <p class="person-position">Actor</p>
+      </div>
+    </div>
+
+    <!-- Post 21 -->
+    <div class="gallery-card">
+      <div class="image-frame">
+        <span class="post-number">#21</span>
+        <img src="Photo/WhatsApp Image 2026-12-05 at 12.52.30 PM (2).jpeg" alt="Guest Dignitary">
+      </div>
+      <div class="card-info">
+        <h2 class="person-name">Hon. Sandeep Khotkar</h2>
+        <p class="person-position">Owner OF Sandeep Group</p>
+      </div>
+    </div>
+
+    <!-- Post 22 -->
+    <div class="gallery-card">
+      <div class="image-frame">
+        <span class="post-number">#22</span>
+        <img src="Photo/WhatsApp Image 2026-12-05 at 12.52.30 PM.jpeg" alt="Guest Dignitary">
+      </div>
+      <div class="card-info">
+        <h2 class="person-name">Hon.Mahesh Landge</h2>
+        <p class="person-position">MLA</p>
+      </div>
+    </div>
+
+ 
+    <!-- Post 23 -->
+    <div class="gallery-card">
+      <div class="image-frame">
+        <span class="post-number">#23</span>
+        <img src="Photo/WhatsApp Image 2026-12-05 at 12.52.31 PM.jpeg" alt="Hon. Prashant Jagtap">
+      </div>
+      <div class="card-info">
+        <h2 class="person-name">Hon. Prashant Jagtap</h2>
+        <p class="person-position">Former Mayor of Pune</p>
+      </div>
+    </div>
+
+    <!-- Post 24 -->
+    <div class="gallery-card">
+      <div class="image-frame">
+        <span class="post-number">#24</span>
+        <img src="Photo/WhatsApp Image 2026-12-09 at 6.26.25 PM.jpeg" alt="Hon. Raju Bhaiya Navghare">
+      </div>
+      <div class="card-info">
+        <h2 class="person-name">Hon. Raju Bhaiya Navghare</h2>
+        <p class="person-position">MLA,(Basmath Assembly Constituency),Maharashtra</p>
+      </div>
+    </div>
+
+     <!-- Post 25 -->
+    <div class="gallery-card">
+      <div class="image-frame">
+        <span class="post-number">#25</span>
+        <img src="Image/Navneet Kaur Rana.jpeg" alt="Hon. Navneet Kaur Rana, former Member of the Lok Sabha.">
+      </div>
+      <div class="card-info">
+        <h2 class="person-name">Hon.Navneet Kaur Rana</h2>
+        <p class="person-position">Former Member Of The Lok Sabha</p>
+      </div>
+    </div>
+
+     <!-- Post 26 -->
+    <div class="gallery-card">
+      <div class="image-frame">
+        <span class="post-number">#26</span>
+        <img src="Image/Shayam Jaju.jpeg" alt="Hon. Shayam Jaju, former National Vice President of the BJP, smiling at a formal event.">
+      </div>
+      <div class="card-info">
+        <h2 class="person-name">Hon.Shayam Jaju</h2>
+        <p class="person-position">Ex-National Vice President Of The BJP</p>
+      </div>
+    </div>
+
+    
+     <!-- Post 27 -->
+    <div class="gallery-card">
+      <div class="image-frame">
+        <span class="post-number">#27</span>
+        <img src="Image/RaoSaheb Danve.jpeg" alt="Hon. Raosaheb Danve, former Minister of State for Railways, stands in a formal setting facing the camera with a composed, respectful expression">
+      </div>
+      <div class="card-info">
+        <h2 class="person-name">Hon.RaoSaheb Danve</h2>
+        <p class="person-position">Former Minister Of State In The Ministry Of Railways Of India</p>
+      </div>
+    </div>
+
+     <!-- Post 28 -->
+    <div class="gallery-card">
+      <div class="image-frame">
+        <span class="post-number">#28</span>
+      <img src="Image/Udit Narayan.jpeg" alt="Hon. Udit Narayan">
+      </div>
+      <div class="card-info">
+        <h2 class="person-name">Hon.Udit Narayan</h2>
+        <p class="person-position">Singer</p>
+      </div>
+    </div>
+
+    <!-- Post 29 -->
+<div class="gallery-card">
+  <div class="image-frame">
+    <span class="post-number">#29</span>
+    <img src="Image/Dhananjay Munde.jpeg" alt="Hon. Dhananjay Munde stands smiling among five other men at an indoor cricket event. The central man wears a light blue jersey with the text CRICKET NAMA, while the group poses closely together in a bright hall with spectators and stage equipment behind them. The warm, celebratory mood is conveyed by their smiles and close proximity." onerror="this.hidden=true">
+  </div>
+  <div class="card-info">
+    <h2 class="person-name">Hon.Dhananjay Munde</h2>
+    <p class="person-position">MLA</p>
+  </div>
+</div>
+
+<!-- Post 30 -->
+<div class="gallery-card">
+  <div class="image-frame">
+    <span class="post-number">#30</span>
+    <img src="Image/Deepka Kesarkar.jpeg" alt="Four men stand together in a formal indoor room, holding a framed portrait of a seated spiritual leader. The central men hold the frame at chest level, while two others stand beside them; a table is visible in the foreground and chairs and a Ganesh statue are behind them. The Marathi text on the framed portrait reads शदधा and गदवी. Their respectful poses and the carefully arranged setting convey a formal, reverent mood." onerror="this.hidden=true">
+  </div>
+  <div class="card-info">
+    <h2 class="person-name">Hon.Deepak Kesarkar</h2>
+    <p class="person-position">MLA</p>
+  </div>
+</div>
+
+<!-- Post 31 -->
+<div class="gallery-card">
+  <div class="image-frame">
+    <span class="post-number">#31</span>
+    <img src="Image/Miland Narvekar.jpeg" alt="Hon. Miland Narvekar">
+  </div>
+  <div class="card-info">
+    <h2 class="person-name">Hon.Miland Narvekar</h2>
+    <p class="person-position">Member Of The Legislative Council Maharashtra</p>
+  </div>
+</div>
+
+   <!-- Post 32 -->
+<div class="gallery-card">
+  <div class="image-frame">
+    <span class="post-number">#32</span>
+    <img src="Image/Vibha Padalkar.jpeg" alt="Hon.Vibha Padalkar">
+  </div>
+  <div class="card-info">
+    <h2 class="person-name">Hon.Vibha Padalkar</h2>
+    <p class="person-position">MD & CEO Of HDFC Life</p>
+  </div>
+</div>
+
+   <!-- Post 33 -->
+<div class="gallery-card">
+  <div class="image-frame">
+    <span class="post-number">#33</span>
+    <img src="Image/Nana Patole.jpeg" alt="Hon. Nana Patole, an MLA, poses in a formal portrait, looking toward the camera with a composed and approachable expression; the setting is an indoor studio or event backdrop with no visible text" onerror="this.hidden=true">
+  </div>
+  <div class="card-info">
+    <h2 class="person-name">Hon.Nana Patole</h2>
+    <p class="person-position">MLA</p>
+  </div>
+</div>
+
+    <!-- Post 34 -->
+<div class="gallery-card">
+  <div class="image-frame">
+    <span class="post-number">#34</span>
+    <img src="Image/Kails Patil.jpeg" alt="Hon.Kails Patil">
+  </div>
+  <div class="card-info">
+    <h2 class="person-name">Hon.Kails Patil</h2>
+    <p class="person-position">MLA</p>
+  </div>
+</div>
+
+   <!-- Post 35 -->
+    <div class="gallery-card">
+    <div class="image-frame">
+    <span class="post-number">#35</span>
+      <img src="Image/Shri Madhukar Nath.jpeg" alt="Shri Madhukar Nath, a yogi, standing for a formal portrait" onerror="this.hidden=true">
+  </div>
+  <div class="card-info">
+    <h2 class="person-name">Shri Madhukar Nath</h2>
+    <p class="person-position">Yogi</p>
+  </div>
+</div>
+
+<!-- Post 36 -->
+    <div class="gallery-card">
+    <div class="image-frame">
+    <span class="post-number">#36</span>
+      <img src="Image/Prasoon Joshi - Ruchir Sharma.jpeg" alt="Prasoon Joshi and Ruchir Sharma">
+  </div>
+  <div class="card-info">
+    <h2 class="person-name">Prasoon Joshi / Ruchir Sharma</h2>
+    <p class="person-position">Chairperson Of Prasar Bharati</p>
+    <p class="person-position">Author</p>
+  </div>
+</div>
+
+<!-- Post 37 -->
+<div class="gallery-card">
+  <div class="image-frame">
+    <span class="post-number">#37</span>
+    <img src="Image/Chandrakant Dad Patil.jpeg" alt="Hon. Chandrakant Dad Patil">
+  </div>
+  <div class="card-info">
+    <h2 class="person-name">Chandrakant Dad Patil</h2>
+    <p class="person-position">Minister Of Higher & Technical Education Of Maharashtra</p>
+  </div>
+</div>
+
+<!-- Post 38 -->
+<div class="gallery-card">
+  <div class="image-frame">
+    <span class="post-number">#38</span>
+    <img src="Image/Bal Shantosh.jpeg" alt="Hon. B.L. Santhosh">
+  </div>
+  <div class="card-info">
+    <h2 class="person-name">B.L. Santhosh</h2>
+    <p class="person-position">National General Secretary Of BJP</p>
+  </div>
+</div>
+    <p class="gallery-empty" id="gallery-empty" hidden>No photos match these filters. Try another name or clear the filters.</p>
+    </section>
+  </main>
+
+  <dialog class="gallery-lightbox" id="gallery-lightbox" aria-label="Photo preview">
+    <button class="lightbox-close" type="button" aria-label="Close photo preview">Close <span aria-hidden="true">×</span></button>
+    <figure>
+      <img id="lightbox-image" alt="">
+      <figcaption>
+        <h2 id="lightbox-name"></h2>
+        <p id="lightbox-position"></p>
+      </figcaption>
+    </figure>
+  </dialog>
+
+  <footer class="gallery-footer">
+    <a href="index.html">Benchmark Bizcon LLP</a>
+    <span>Shared moments, lasting connections</span>
+  </footer>
+</body>
+</html>
+
+ 

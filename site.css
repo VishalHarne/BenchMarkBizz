@@ -2327,6 +2327,11 @@ footer h3 {
   transition: transform 450ms cubic-bezier(0.2, 0.75, 0.25, 1);
 }
 
+.post-32-card .image-open img {
+  object-fit: cover;
+  object-position: center top;
+}
+
 .image-open::after {
   position: absolute;
   right: 12px;
